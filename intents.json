@@ -1,0 +1,47 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hi", "hey"],
+      "responses": [
+        "Hello! How can I help you?",
+        "Hi there!",
+        "Welcome!"
+      ]
+    },
+
+    {
+      "tag": "working_hours",
+      "patterns": ["hours", "working hours", "open time"],
+      "responses": [
+        "We are open from 9 AM to 6 PM."
+      ]
+    },
+
+    {
+      "tag": "order_tracking",
+      "patterns": ["track order", "where is my order", "order status"],
+      "responses": [
+        "Please provide your order ID for tracking."
+      ]
+    },
+
+    {
+      "tag": "return_policy",
+      "patterns": ["return", "refund", "replace product"],
+      "responses": [
+        "Products can be returned within 7 days."
+      ]
+    },
+
+    {
+      "tag": "payment",
+      "patterns": ["payment", "payment methods", "upi"],
+      "responses": [
+        "We accept UPI, Credit Card, Debit Card, and Net Banking."
+      ]
+    }
+
+  ]
+}
